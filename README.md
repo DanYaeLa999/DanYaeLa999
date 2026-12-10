@@ -1,4 +1,5 @@
-<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=DanYaeLa&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm DanYaeLa</h1>
+<h3 align="center">Student</h3>
 
 <p align="center">
   <a href="https://komarev.com/ghpvc/?username=DanYaeLa">
@@ -16,23 +17,8 @@
 - Web Development
 
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <a href="https://github.com/DanYaeLa">
-    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DanYaeLa&cache_seconds=7200&layout=compact&theme=github_dark&border_radius=10" alt="DanYaeLa's GitHub Stats" />
-  </a>
-  <img src="https://streak-stats.demolab.com/?user=DanYaeLa&theme=github_dark&hide_border=true&cache_seconds=86400" alt="DanYaeLa's GitHub Streak" width="49%" />
-</p>
-<p align="center">
-  <img src="https://trophy.ryglcloud.net/?username=DanYaeLa&theme=github_dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="DanYaeLa's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=DanYaeLa&theme=github_dark&radius=10" alt="DanYaeLa's Activity Graph" />
-</p>
-<div align="center">
-  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
-</div>
 
+  
 
 ## 🛠️ Languages & Tools
 

@@ -2,7 +2,7 @@
 <h3 align="center">Student</h3>
 
 <p align="center">
-  <a href="https://github.com/DanYaeLa999/?username=DanYaeLa999">
+    <a href="https://github.com/DanYaeLa999">?username=DanYaeLa999">
     <img src="https://komarev.com/ghpvc/?username=DanYaeLa&label=Profile%20views&color=00FFFF&style=flat-square" alt="DanYaeLa999's profile views" />
   </a>
 </p>

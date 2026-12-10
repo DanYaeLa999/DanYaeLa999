@@ -1,9 +1,8 @@
-<h1 align="center">Hey <img src="https://raw.githubusercontent.com/sindresorhus/sindresorhus/refs/heads/main/cat-typing.gif" height="30px" width="30px"> I'm DanYaeLa999</h1>
-<h3 align="center">Student</h3>
+<img src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:a371f7&text=DanYaeLa&fontSize=60&fontColor=FFFFFF&animation=fadeIn&fontAlignY=40&desc=Student&descSize=22&descColor=FFFFFF&descAlignY=65" width="100%"/>
 
 <p align="center">
-    <a href="https://github.com/DanYaeLa999"?username=DanYaeLa999">
-    <img src="https://komarev.com/ghpvc/?username=DanYaeLa&label=Profile%20views&color=00FFFF&style=flat-square" alt="DanYaeLa999's profile views" />
+  <a href="https://komarev.com/ghpvc/?username=DanYaeLa">
+    <img src="https://komarev.com/ghpvc/?username=DanYaeLa&label=Profile%20views&color=00FFFF&style=flat-square" alt="DanYaeLa's profile views" />
   </a>
 </p>
 
@@ -16,6 +15,23 @@
 ## 🧠 My Focus Areas
 - Web Development
 
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <a href="https://github.com/DanYaeLa">
+    <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DanYaeLa&cache_seconds=7200&layout=compact&theme=github_dark&border_radius=10" alt="DanYaeLa's GitHub Stats" />
+  </a>
+  <img src="https://streak-stats.demolab.com/?user=DanYaeLa&theme=github_dark&hide_border=true&cache_seconds=86400" alt="DanYaeLa's GitHub Streak" width="49%" />
+</p>
+<p align="center">
+  <img src="https://trophy.ryglcloud.net/?username=DanYaeLa&theme=github_dark&no-frame=true&no-bg=true&margin-w=4&cache_seconds=86400" alt="DanYaeLa's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://github-readme-activity-graph.vercel.app/graph?username=DanYaeLa&theme=github_dark&radius=10" alt="DanYaeLa's Activity Graph" />
+</p>
+<div align="center">
+  <img src="profile-3d-city.svg" alt="3D City" width="100%" />
+</div>
 
 
 ## 🛠️ Languages & Tools
@@ -97,33 +113,15 @@
   </a>
 </p>
 
-![Top language](https://stats.pphat.top/languages?username=DanYaeLa)
-<br/>
-
 ## 🔗 Connect with Me
 <p align="center">
-  <a href="d">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/LinkedIN.svg" alt="LinkedIn" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="d">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Twitter.svg" alt="Twitter" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="https://wa.me/123456789">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WhatsApp.svg" alt="WhatsApp" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="d">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Youtube.svg" alt="YouTube" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="mailto:danyaelavungshenmang999@gmail.com">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/Gmail.svg" alt="Gmail" width="40" />
-  </a>&nbsp;&nbsp;
-  <a href="d">
-    <img src="https://raw.githubusercontent.com/gauravghongde/social-icons/master/SVG/Color/WWW.svg" alt="Website" width="40" />
-  </a>
+  <a href="d"><img align="center" src="https://img.shields.io/badge/LinkedIn-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white&color=00FFFF" alt="DanYaeLa's LinkedIn"/></a>&nbsp;&nbsp;
+  <a href="d"><img align="center" src="https://img.shields.io/badge/Twitter-%231DA1F2.svg?style=for-the-badge&logo=Twitter&logoColor=white&color=FF00FF" alt="DanYaeLa's Twitter"/></a>&nbsp;&nbsp;
+  <a href="d"><img align="center" src="https://img.shields.io/badge/YouTube-%23FF0000.svg?style=for-the-badge&logo=YouTube&logoColor=white&color=FF00FF" alt="DanYaeLa's YouTube"/></a>&nbsp;&nbsp;
+  <a href="mailto:danyaelavungshenmang999@gmail.com"><img align="center" src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white&color=00FFFF" alt="DanYaeLa's Email"/></a>&nbsp;&nbsp;
+  <a href="d"><img align="center" src="https://img.shields.io/badge/Website-46BC99?style=for-the-badge&logo=About.me&logoColor=white" alt="Personal Website"/></a>&nbsp;&nbsp;
+  <a href="https://wa.me/123456789"><img align="center" src="https://img.shields.io/badge/WhatsApp-25D366?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
 </p>
-
-## 💬 Quote
-> Hi coders..
 
 <p align="center">
   <img src="https://raw.githubusercontent.com/czl9707/gh-space-shooter/main/example.gif" alt="Space shooter contribution graph" />

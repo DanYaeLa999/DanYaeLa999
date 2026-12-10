@@ -2,8 +2,8 @@
 <h3 align="center">Student</h3>
 
 <p align="center">
-  <a href="https://komarev.com/ghpvc/?username=DanYaeLa">
-    <img src="https://komarev.com/ghpvc/?username=DanYaeLa&label=Profile%20views&color=00FFFF&style=flat-square" alt="DanYaeLa's profile views" />
+  <a href="https://komarev.com/ghpvc/?username=DanYaeLa999">
+    <img src="https://komarev.com/ghpvc/?username=DanYaeLa&label=Profile%20views&color=00FFFF&style=flat-square" alt="DanYaeLa999's profile views" />
   </a>
 </p>
 
@@ -19,7 +19,7 @@
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
-  <a href="https://github.com/DanYaeLa">
+  <a href="https://github.com/DanYaeLa999">
     <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=DanYaeLa&cache_seconds=7200&layout=compact&theme=github_dark&border_radius=10" alt="DanYaeLa's GitHub Stats" />
   </a>
   <img src="https://streak-stats.demolab.com/?user=DanYaeLa&theme=github_dark&hide_border=true&cache_seconds=86400" alt="DanYaeLa's GitHub Streak" width="49%" />

@@ -79,23 +79,6 @@
     <li>☁️ DevOps &amp; Cloud deployment</li>
   </ul>
 </div>
-
-<!-- ===================== GITHUB STATS ===================== -->
-<div align="center">
-  <h2>📊 GitHub Stats</h2>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api?username=DanYaeLa&show_icons=true&bg_color=00000000&title_color=00FFFF&text_color=FFFFFF&icon_color=FF00FF&border_color=FFFFFF&border_radius=20"
-         alt="DanYaeLa's GitHub stats" height="170" />
-    &nbsp;
-    <img src="https://streak-stats.demolab.com?user=DanYaeLa&background=00000000&border=FFFFFF&stroke=00FFFF&ring=FF00FF&fire=FF00FF&currStreakNum=FFFFFF&sideNums=FFFFFF&currStreakLabel=00FFFF&sideLabels=00FFFF&dates=AAAAAA&border_radius=20"
-         alt="DanYaeLa's streak stats" height="170" />
-  </p>
-  <p>
-    <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=DanYaeLa&layout=compact&bg_color=00000000&title_color=00FFFF&text_color=FFFFFF&border_color=FFFFFF&border_radius=20"
-         alt="DanYaeLa's top languages" height="170" />
-  </p>
-</div>
-
 <!-- ===================== LANGUAGES & TOOLS ===================== -->
 <div style="
   background: rgba(255,255,255,0.06);
